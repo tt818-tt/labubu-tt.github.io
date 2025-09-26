@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "title": "My Portfolio",
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcome": "Welcome to My Portfolio",
+    "description": "I am a passionate developer focused on creating excellent digital experiences",
+    "cta": "View My Work"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I am a Python Developer, specializing in message middleware, real-time data processing, and high-availability architecture design. I love Rust, Lucky Star, Bocchi the Rock, and Yuru Camp.",
+    "skills": "Skills",
+    "experience": "Professional Experience",
+    "education": "Education",
+    "achievements": "Achievements",
+    "education": {
+      "bachelor": "Bachelor",
+      "master": "Master"
+    },
+    "work": {
+      "software_engineer": "Software Engineer"
+    },
+    "achievements_list": {
+      "tsinghua": "Outstanding Graduate of Tsinghua University",
+      "microsoft": "Microsoft MVP",
+      "huawei": "Huawei Developer Certification"
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "demo": "View Demo",
+    "source": "Source Code",
+    "item1": {
+      "title": "Project Title 1",
+      "description": "This is an innovative web application that showcases the application of modern frontend technologies."
+    },
+    "item2": {
+      "title": "Project Title 2",
+      "description": "A full-stack application developed with the latest technology stack, providing excellent user experience."
+    },
+    "item3": {
+      "title": "Project Title 3",
+      "description": "A responsive mobile application designed to adapt to various device sizes."
+    }
+  },
+  "contact": {
+    "title": "Contact Me",
+    "info": "Contact Information",
+    "description": "If you are interested in my work, feel free to contact me!",
+    "email": "Email",
+    "website": "Website",
+    "social": "Social Media",
+    "website_text": "Website",
+    "email_text": "Email",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send Message"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 My Portfolio. All rights reserved.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter"
+  }
+}
